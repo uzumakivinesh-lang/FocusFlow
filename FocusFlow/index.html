@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>FocusFlow — Study Dashboard</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div><p class="eyebrow">YOUR PERSONAL STUDY SPACE</p><h1>FocusFlow</h1></div>
+      <div class="date" id="date"></div>
+    </header>
+    <section class="hero">
+      <div><p class="eyebrow">ONE STEP AT A TIME</p><h2>Make today count.</h2><p>Keep your tasks clear and your focus steady.</p></div>
+      <div class="timer-card">
+        <p class="eyebrow">FOCUS TIMER</p><div id="timer">25:00</div>
+        <div class="timer-controls"><button id="start">Start</button><button class="secondary" id="reset">Reset</button></div>
+        <small>25 minutes focus · 5 minutes rest</small>
+      </div>
+    </section>
+    <section class="grid">
+      <div class="panel tasks-panel">
+        <div class="panel-head"><div><p class="eyebrow">PLAN YOUR DAY</p><h3>Tasks</h3></div><span id="task-count">0 tasks</span></div>
+        <form id="task-form"><input id="task-input" placeholder="Add a task..." maxlength="120" required><button type="submit">Add</button></form>
+        <ul id="tasks" class="tasks"></ul>
+      </div>
+      <div class="panel notes-panel">
+        <p class="eyebrow">QUICK NOTES</p><h3>Your notes</h3>
+        <textarea id="notes" placeholder="Ideas, reminders, or things to remember..."></textarea>
+        <p class="save-status" id="save-status">Saved locally in this browser</p>
+      </div>
+    </section>
+    <footer>FocusFlow · A simple, free study dashboard</footer>
+  </main>
+  <script src="script.js"></script>
+</body>
+</html>
